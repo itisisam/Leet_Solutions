@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0628-maximum-product-of-three-numbers](https://github.com/itisisam/Leet_Solutions/tree/master/0628-maximum-product-of-three-numbers) |
 | [0695-max-area-of-island](https://github.com/itisisam/Leet_Solutions/tree/master/0695-max-area-of-island) |
 | [0735-asteroid-collision](https://github.com/itisisam/Leet_Solutions/tree/master/0735-asteroid-collision) |
+| [0875-koko-eating-bananas](https://github.com/itisisam/Leet_Solutions/tree/master/0875-koko-eating-bananas) |
 | [0877-stone-game](https://github.com/itisisam/Leet_Solutions/tree/master/0877-stone-game) |
 | [0946-validate-stack-sequences](https://github.com/itisisam/Leet_Solutions/tree/master/0946-validate-stack-sequences) |
 | [1254-number-of-closed-islands](https://github.com/itisisam/Leet_Solutions/tree/master/1254-number-of-closed-islands) |
@@ -360,6 +361,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0098-validate-binary-search-tree](https://github.com/itisisam/Leet_Solutions/tree/master/0098-validate-binary-search-tree) |
 | [0099-recover-binary-search-tree](https://github.com/itisisam/Leet_Solutions/tree/master/0099-recover-binary-search-tree) |
 | [0701-insert-into-a-binary-search-tree](https://github.com/itisisam/Leet_Solutions/tree/master/0701-insert-into-a-binary-search-tree) |
+| [0875-koko-eating-bananas](https://github.com/itisisam/Leet_Solutions/tree/master/0875-koko-eating-bananas) |
 ## Graph Theory
 |  |
 | ------- |
